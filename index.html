@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hassan Khan | AI Student & Web Designer</title>
+    <meta name="description" content="Portfolio of Hassan Khan, an AI student and Web Designer.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="mouse-spotlight"></div>
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">HK<span class="logo-dot">.</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#experience" class="mobile-link">Experience</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section section-padding">
+            <div class="hero-container container">
+                <p class="hero-subtitle fade-up">Welcome to my universe</p>
+                <h1 class="hero-title fade-up" style="animation-delay: 0.1s;">
+                    Hassan Khan
+                </h1>
+                <h2 class="hero-roles fade-up" style="animation-delay: 0.2s;">
+                    <span class="role-static">I am an </span>
+                    <span class="typing-text neon-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc fade-up" style="animation-delay: 0.3s;">
+                    Aspiring Web and Graphic Designer passionate about combining creativity and technology to build modern digital experiences.
+                </p>
+                <div class="hero-cta fade-up" style="animation-delay: 0.4s;">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="#" class="btn btn-secondary">
+                        <span>Download CV</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title"><span class="neon-number">01.</span> About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-content fade-up">
+                        <div class="glass-card p-xl">
+                            <p class="mb-lg">
+                                Hello! I'm <strong>Hassan Khan</strong>, a BS Artificial Intelligence student at <span class="neon-text">PAF-IAST Haripur</span>. My journey into the world of tech started with a profound curiosity about how digital experiences are crafted.
+                            </p>
+                            <p class="mb-lg">
+                                I am skilled in web design, game crafting, and digital creativity. My passion lies at the intersection of AI, UI/UX, branding, and modern web experiences. I love creating designs that don't just look good, but provide a seamless and engaging experience for users.
+                            </p>
+                            <p>
+                                With strong communication and problem-solving skills, I strive to bring ideas to life through code and creativity, always aiming to push the boundaries of what's possible on the web.
+                            </p>
+                            <div class="floating-badges mt-xl">
+                                <span class="glass-badge">AI Student</span>
+                                <span class="glass-badge">UI/UX</span>
+                                <span class="glass-badge">Web Design</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-wrapper fade-up" style="animation-delay: 0.2s;">
+                        <div class="about-image-card glass-card">
+                            <div class="image-glow"></div>
+                            <div class="image-placeholder">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title"><span class="neon-number neon-purple">02.</span> Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Technical Skills -->
+                    <div class="skills-column fade-up">
+                        <h3 class="column-title"><i class="fas fa-code icon-blue"></i> Technical Skills</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info"><span>HTML / CSS / JavaScript</span><span class="skill-percent">90%</span></div>
+                                <div class="progress-bar-wrap"><div class="progress-bar bar-blue" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>C++</span><span class="skill-percent">75%</span></div>
+                                <div class="progress-bar-wrap"><div class="progress-bar bar-cyan" data-width="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Adobe Photoshop / Illustrator</span><span class="skill-percent">85%</span></div>
+                                <div class="progress-bar-wrap"><div class="progress-bar bar-purple" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>Canva</span><span class="skill-percent">95%</span></div>
+                                <div class="progress-bar-wrap"><div class="progress-bar bar-pink" data-width="95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info"><span>MS Word / Excel / PowerPoint</span><span class="skill-percent">88%</span></div>
+                                <div class="progress-bar-wrap"><div class="progress-bar bar-blue" data-width="88%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Professional Skills -->
+                    <div class="skills-column fade-up" style="animation-delay: 0.2s;">
+                        <h3 class="column-title"><i class="fas fa-briefcase icon-purple"></i> Professional Skills</h3>
+                        <div class="professional-skills-flex">
+                            <div class="glass-skill-card hover-glow-purple">
+                                <i class="fas fa-tasks"></i>
+                                <span>Project Management</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-blue">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Social Media Planning</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-cyan">
+                                <i class="fas fa-pen-nib"></i>
+                                <span>Copywriting</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-pink">
+                                <i class="fas fa-cogs"></i>
+                                <span>CMS Management</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-purple">
+                                <i class="fas fa-bullhorn"></i>
+                                <span>Marketing Management</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-blue">
+                                <i class="fas fa-comments"></i>
+                                <span>Communication</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-cyan">
+                                <i class="fas fa-sync"></i>
+                                <span>Adaptability</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-pink">
+                                <i class="fas fa-bolt"></i>
+                                <span>Quick Thinking</span>
+                            </div>
+                            <div class="glass-skill-card hover-glow-purple">
+                                <i class="fas fa-puzzle-piece"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container container-sm">
+                <div class="section-header fade-up">
+                    <h2 class="section-title"><span class="neon-number neon-cyan">03.</span> Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Exp 1 -->
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot dot-blue"></div>
+                        <div class="timeline-date">2025</div>
+                        <div class="timeline-content glass-card hover-tilt">
+                            <h3 class="timeline-title">Participated in group project</h3>
+                            <h4 class="timeline-subtitle neon-text">Magnet Levitation - PAF-IAST Haripur</h4>
+                            <ul class="timeline-list">
+                                <li><i class="fas fa-caret-right icon-blue"></i> Worked with team on magnet levitation project</li>
+                                <li><i class="fas fa-caret-right icon-blue"></i> Managed planning and coordination</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Exp 2 -->
+                    <div class="timeline-item fade-up">
+                        <div class="timeline-dot dot-purple"></div>
+                        <div class="timeline-date">2025 - Present</div>
+                        <div class="timeline-content glass-card hover-tilt">
+                            <h3 class="timeline-title">Freelance Web & Graphic Designer</h3>
+                            <h4 class="timeline-subtitle neon-purple">Remote</h4>
+                            <ul class="timeline-list">
+                                <li><i class="fas fa-caret-right icon-purple"></i> Designed responsive portfolio websites</li>
+                                <li><i class="fas fa-caret-right icon-purple"></i> Created logos and social media graphics</li>
+                                <li><i class="fas fa-caret-right icon-purple"></i> Delivered creative digital solutions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header fade-up">
+                    <h2 class="section-title"><span class="neon-number neon-pink">04.</span> Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card fade-up">
+                        <div class="project-image-wrap">
+                            <div class="project-overlay overlay-blue"></div>
+                            <!-- Mock background gradient since we don't have images -->
+                            <div class="project-mock-img bg-grad-1"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-icon-float border-blue"><i class="fas fa-magnet icon-blue"></i></div>
+                            <p class="project-category neon-text">Hardware & AI</p>
+                            <h3 class="project-title">Magnet Levitation</h3>
+                            <p class="project-desc">A group project focused on magnetic levitation principles, combining engineering and precise control mechanisms.</p>
+                            <div class="project-tags">
+                                <span>C++</span><span>Hardware</span><span>Physics</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card fade-up" style="animation-delay: 0.1s;">
+                        <div class="project-image-wrap">
+                            <div class="project-overlay overlay-purple"></div>
+                            <div class="project-mock-img bg-grad-2"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-icon-float border-purple"><i class="fas fa-laptop-code icon-purple"></i></div>
+                            <p class="project-category neon-purple">Web Development</p>
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-desc">A modern, responsive portfolio website featuring a futuristic glassmorphism design and smooth animations.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card fade-up">
+                        <div class="project-image-wrap">
+                            <div class="project-overlay overlay-cyan"></div>
+                            <div class="project-mock-img bg-grad-3"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-icon-float border-cyan"><i class="fas fa-bezier-curve icon-cyan"></i></div>
+                            <p class="project-category neon-cyan">Graphic Design</p>
+                            <h3 class="project-title">Logo Design Collection</h3>
+                            <p class="project-desc">A collection of custom logo designs crafted for various freelance clients, focusing on brand identity and aesthetics.</p>
+                            <div class="project-tags">
+                                <span>Illustrator</span><span>Photoshop</span><span>Branding</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card fade-up" style="animation-delay: 0.1s;">
+                        <div class="project-image-wrap">
+                            <div class="project-overlay overlay-pink"></div>
+                            <div class="project-mock-img bg-grad-4"></div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-icon-float border-pink"><i class="fas fa-photo-video icon-pink"></i></div>
+                            <p class="project-category neon-pink">Content Creation</p>
+                            <h3 class="project-title">Social Media Graphics Showcase</h3>
+                            <p class="project-desc">Engaging visual content designed for social media campaigns, boosting online presence and audience engagement.</p>
+                            <div class="project-tags">
+                                <span>Canva</span><span>Design</span><span>Marketing</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Contact Section -->
+        <section class="bottom-sections section-padding">
+            <div class="container">
+                <div class="split-grid">
+                    
+                    <!-- Education -->
+                    <div id="education" class="fade-up">
+                        <div class="section-header mb-md">
+                            <h2 class="section-title"><span class="neon-number neon-purple">05.</span> Education</h2>
+                        </div>
+                        
+                        <div class="glass-card p-xl border-top-purple edu-card">
+                            <div class="edu-header">
+                                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                                <div class="edu-info">
+                                    <h3 class="edu-degree">BS Artificial Intelligence</h3>
+                                    <p class="edu-school">PAF-IAST Haripur</p>
+                                    <p class="edu-year neon-purple">Expected Graduation: 2029</p>
+                                </div>
+                            </div>
+                            <p class="edu-desc text-muted">
+                                Currently pursuing a Bachelor's degree in Artificial Intelligence, focusing on modern computing technologies, machine learning, and their applications in solving real-world problems.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div id="contact" class="fade-up" style="animation-delay: 0.2s;">
+                        <div class="section-header mb-md">
+                            <h2 class="section-title"><span class="neon-number neon-blue">06.</span> Contact</h2>
+                        </div>
+
+                        <div class="glass-card p-xl contact-card">
+                            <p class="mb-lg text-muted">
+                                I'm currently looking for new opportunities. Whether you have a question, a project, or just want to say hi, my inbox is always open!
+                            </p>
+                            
+                            <form class="contact-form" id="contact-form">
+                                <div class="form-group">
+                                    <input type="text" id="name" required class="form-control" placeholder=" ">
+                                    <label for="name" class="form-label">Name</label>
+                                    <div class="form-line"></div>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" required class="form-control" placeholder=" ">
+                                    <label for="email" class="form-label">Email</label>
+                                    <div class="form-line"></div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="message" required class="form-control" rows="3" placeholder=" "></textarea>
+                                    <label for="message" class="form-label">Message</label>
+                                    <div class="form-line"></div>
+                                </div>
+                                <button type="submit" class="btn btn-primary w-full">
+                                    <span>Send Message</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </form>
+
+                            <div class="contact-details mt-lg">
+                                <a href="mailto:hk458943@gmail.com" class="contact-item">
+                                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                    <span>hk458943@gmail.com</span>
+                                </a>
+                                <a href="tel:03298669576" class="contact-item">
+                                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                                    <span>0329 8669576</span>
+                                </a>
+                                <div class="contact-item">
+                                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                    <span>Haripur, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-glow-line"></div>
+        <div class="container footer-container">
+            <div class="social-links">
+                <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="footer-text">
+                Designed & Built by <span class="neon-text">Hassan Khan</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Vanilla JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
